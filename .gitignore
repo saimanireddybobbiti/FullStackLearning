@@ -1,0 +1,19 @@
+# Visual Studio / .NET
+bin/
+obj/
+*.user
+*.suo
+.vs/
+
+# Rider
+.idea/
+
+# Node / Angular
+node_modules/
+dist/
+npm-debug.log
+package-lock.json
+
+# OS
+Thumbs.db
+.DS_Store

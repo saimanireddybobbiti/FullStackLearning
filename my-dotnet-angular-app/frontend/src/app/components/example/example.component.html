@@ -1,0 +1,9 @@
+<div>
+  <h1>Example Component</h1>
+  <p>This is an example component demonstrating how to use Angular components.</p>
+  <button (click)="fetchData()">Fetch Data</button>
+  <div *ngIf="data">
+    <h2>Data from API:</h2>
+    <pre>{{ data | json }}</pre>
+  </div>
+</div>
